@@ -23,17 +23,17 @@ This case study showcases the complete demand planning infrastructure built for 
 ## Project Components
 
 ### 1. Excel Dashboard & Analytics
-- **File:** `Retail_Company_A_Demand_Planning_Dashboard.xlsx`
+- **File:** [Demand planning workbook](Retail%20Company%20A_Demand_Planning_Dashboard%20v.1.xlsx)
 - **Description:** Complete functional Excel workbook with 7 interconnected worksheets
 - **Features:** Live formulas, conditional formatting, embedded charts, automated calculations
 
 ### 2. Standard Operating Procedures (SOP)
-- **File:** `Retail_Company_A_SOP.docx`
+- **File:** [SOP-Demand-Planning.md](SOP-Demand-Planning.md)
 - **Description:** Comprehensive operational framework for demand planning processes
 - **Content:** Daily/weekly/monthly procedures, KPIs, meeting cadences, governance
 
 ### 3. Continuous Improvement Framework
-- **File:** `Retail_Company_A_Continuous_Improvement.docx`
+- **File:** [Continuous-Improvement.md](Continuous-Improvement.md)
 - **Description:** PDCA-based improvement methodology with governance structure
 - **Content:** Process improvement lifecycle, metrics, training protocols
 
@@ -70,9 +70,9 @@ This case study showcases the complete demand planning infrastructure built for 
 
 | File | Type | Description |
 |------|------|-------------|
-| `Retail_Company_A_Dashboard.xlsx` | Excel | Main analytics dashboard with live formulas |
-| `Retail_Company_A_SOP.pdf` | Documentation | Standard operating procedures |
-| `Retail_Company_A_CI_Framework.pdf` | Documentation | Continuous improvement methodology |
+| [Demand planning workbook](Retail%20Company%20A_Demand_Planning_Dashboard%20v.1.xlsx) | Excel | Main analytics dashboard with live formulas |
+| [SOP-Demand-Planning.md](SOP-Demand-Planning.md) | Documentation | Standard operating procedures |
+| [Continuous-Improvement.md](Continuous-Improvement.md) | Documentation | Continuous improvement methodology |
 | `README.md` | Documentation | This project overview |
 
 ## How to Use
