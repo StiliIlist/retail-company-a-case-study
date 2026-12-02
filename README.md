@@ -107,3 +107,6 @@ The guide specifies reorder point = ROUNDUP(avg weekly demand × lead time weeks
 
 ### Acceptance plan
 Obtain complete time-stamped source history, confirm missing periods versus zero sales, establish a chronological holdout, report MAE/WAPE with denominator and benchmark, reconcile inventory and supplier data, and substantiate any savings against a comparable baseline. Do not interpret the seven-row sample as a validated forecast backtest. Numerical claims remain unverified.
+
+## Reproducible reference model (new)
+[Python reference model](reference_model.py) and [holdout results](reference-results.csv) use 24 explicitly synthetic weekly demand observations, with a 12-week rolling holdout and no future observations used in each forecast. Run `python reference_model.py` with Python 3 (standard library only). Independently recomputed arithmetic: four-week moving average MAE 4.354 units, WAPE 3.282%; naive baseline MAE 4.917 units, WAPE 3.706%. EOQ 322.49 units; safety stock 46.53 units; reorder point 247 units for the example assumptions. These reference outputs do not validate the original Excel workbook or its historical claims. Python script execution itself remains pending; outputs were independently calculated in JavaScript.
