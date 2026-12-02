@@ -113,3 +113,6 @@ Obtain complete time-stamped source history, confirm missing periods versus zero
 
 ## Continuous improvement update
 [Automated model QA](.github/workflows/model-qa.yml) added for the synthetic Python reference model, not the original workbook.
+
+## Continuous improvement history
+[Improvement log](IMPROVEMENT_LOG.md) — dated changes, scoped QA evidence, unresolved defects and next actions.
