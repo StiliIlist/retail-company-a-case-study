@@ -1,12 +1,19 @@
 # Retail Company A - Demand Planning Case Study
 
+[Operations Management Portfolio — featured projects](https://github.com/StiliIlist/vendor-scaled-operations-lab-Select-Public./blob/main/PORTFOLIO.md)
+
+**Project type:** Demand planning case study; data provenance and numerical outcomes require verification.
+
+**Quick review:** See project components below; numerical claims are not independently validated.
+
+
 ## Overview
 A comprehensive demand planning and inventory management case study demonstrating advanced Excel modeling, forecasting techniques, and operational process optimization for a growing DTC retail company.
 
 ## Project Summary
 This case study showcases the complete demand planning infrastructure built for a fast-growing direct-to-consumer apparel retailer. The solution addresses key challenges in inventory optimization, demand forecasting, and cross-functional planning coordination.
 
-## Business Impact
+## Reported case-study figures — unverified
 - **$167K** inventory value optimization
 - **87.3%** forecast accuracy achievement
 - **$25K-50K** estimated annual savings through optimized ordering
@@ -52,9 +59,9 @@ This case study showcases the complete demand planning infrastructure built for 
 - Safety stock and reorder point optimization
 - Cross-functional stakeholder alignment
 
-## Results & Outcomes
+## Reported outcomes — validation pending
 - Inventory coverage optimized to 6-10 weeks target range
-- Forecast accuracy approaching 90% industry benchmark
+- Reported forecast accuracy approaching 90%; benchmark and calculation basis not verified
 - Automated exception reporting for proactive management
 - Standardized cross-functional planning processes
 - Scalable framework supporting business growth
@@ -85,5 +92,5 @@ This case study demonstrates capabilities in:
 For questions about this case study or to discuss similar projects, please connect via LinkedIn or email.
 
 ---
-*This case study represents anonymized work completed for confidentiality purposes. All company names and specific data have been modified while maintaining analytical integrity.*
+**Data provenance:** The original documentation described this as anonymized work with modified data. The underlying provenance, forecast accuracy methodology and financial calculations have not been independently verified. Treat the reported figures as illustrative or unverified case-study claims, not realized employer savings or validated forecast performance.
 
