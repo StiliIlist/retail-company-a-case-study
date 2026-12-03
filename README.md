@@ -7,6 +7,17 @@
 **Quick review:** See project components below; numerical claims are not independently validated.
 
 
+## Management case brief
+**Situation / task:** Improve replenishment decisions with demand forecasts and a transparent benchmark.
+
+**Analysis / solution:** Synthetic rolling 12-week holdout; four-week moving average versus naïve; EOQ and ROP.
+
+**Recommendation / illustrative result:** WAPE 3.282% versus 3.706%; EOQ 322.49 and ROP 247 under stated assumptions.
+
+**Validation and lessons:** Python reference model QA passed previously; original historical workbook claims remain unverified.
+
+[Continuous improvement history](IMPROVEMENT_LOG.md)
+
 ## Overview
 A comprehensive demand planning and inventory management case study demonstrating advanced Excel modeling, forecasting techniques, and operational process optimization for a growing DTC retail company.
 
